@@ -5,4 +5,4 @@ This is a mod made specifically for Team Extreme players to filter certain incom
 The purpose of ChannelFilter is to not display unwanted chat channels while still being able to view messages such as kicks, /f f output, and /iteminfo output, something that TabbyChat cannot do unless you set specific filters.
 
 ###Documentation###
-* Features
+* [Features](https://github.com/Kyzderp/ChannelFilterMod/wiki/Features)

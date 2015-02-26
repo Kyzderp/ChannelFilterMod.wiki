@@ -9,4 +9,4 @@ The "Other Options" are a little different. Keeping "Always Show Staff" enabled 
 If you attempt to talk in a channel that you have as disabled, ChannelFilter will still display the message you sent but also alert you that you are talking in a hidden channel.
 ![](http://puu.sh/gcRdl/ff97a93819.png)
 
-Note that this mod cancels the chat message packet completely, so if you are ignoring a chat channel, it will NOT get logged into your client logs at all, including Tabby Chat logs.
+Note that this mod cancels the chat message packet completely, so if you are ignoring a chat channel, it will NOT get logged into your client logs at all, including TabbyChat logs. Disabling a chat channel will override TabbyChat, meaning it still won't show up even if your TabbyChat is tabbed onto that channel.

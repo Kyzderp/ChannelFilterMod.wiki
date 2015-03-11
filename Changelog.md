@@ -1,0 +1,13 @@
+###Release 1.0.0###
+Initial release
+
+Features:
+* Channel filters for Global, Help, Trade, Local, Faction, and Allies. 
+* Two options: Show Staff and Show Self.
+
+###Release 1.1.0###
+New Features:
+* Added options to ignore [Shop] messages and MrLobaLoba announcements.
+
+Fixed Bugs:
+* No longer says you are talking in a hidden channel if someone with the same beginning of your name talks in a hidden channel.

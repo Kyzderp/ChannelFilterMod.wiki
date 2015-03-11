@@ -1,9 +1,10 @@
-This is a mod made specifically for Team Extreme players to filter certain incoming chat channels. It is not meant to replace TabbyChat; in fact, it can be used in conjunction with TabbyChat. 
+This is a 1.7.2 mod made specifically for Team Extreme players to filter certain incoming chat channels. It is not meant to replace TabbyChat; in fact, it can be used in conjunction with TabbyChat. 
 
 The purpose of ChannelFilter is to not display unwanted chat channels while still being able to view messages such as kicks, /f f output, and /iteminfo output, something that TabbyChat cannot do unless you set specific filters.
 
 ###Documentation###
 * [Features and Usage](https://github.com/Kyzderp/ChannelFilterMod/wiki/Features) <<< click here!
 * [Download and Installation](https://github.com/Kyzderp/ChannelFilterMod/wiki/Download-and-Installation)
+* [Changelog](https://github.com/Kyzderp/ChannelFilterMod/wiki/Changelog)
 
 ![](http://puu.sh/gbZBm/9fa1f3c56f.jpg)

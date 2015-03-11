@@ -11,3 +11,7 @@ New Features:
 
 Fixed Bugs:
 * No longer says you are talking in a hidden channel if someone with the same beginning of your name talks in a hidden channel.
+
+###Release 1.1.1###
+Fixed Bugs:
+* MrLobaLoba filter actually works now.

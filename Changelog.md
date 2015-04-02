@@ -15,3 +15,10 @@ Fixed Bugs:
 ###Release 1.1.1###
 Fixed Bugs:
 * MrLobaLoba filter actually works now.
+
+###Release 1.2.0###
+New Features:
+* Added ability to ignore specified factions through /cf ignore
+
+Fixed Bugs:
+* The key in control options is now correctly labelled.

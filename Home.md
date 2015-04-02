@@ -4,6 +4,7 @@ The purpose of ChannelFilter is to not display unwanted chat channels while stil
 
 ###Documentation###
 * [Features and Usage](https://github.com/Kyzderp/ChannelFilterMod/wiki/Features) <<< click here!
+* [Commands](https://github.com/Kyzderp/ChannelFilterMod/wiki/Commands)
 * [Download and Installation](https://github.com/Kyzderp/ChannelFilterMod/wiki/Download-and-Installation)
 * [Changelog](https://github.com/Kyzderp/ChannelFilterMod/wiki/Changelog)
 

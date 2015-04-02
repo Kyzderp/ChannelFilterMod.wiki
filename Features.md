@@ -9,6 +9,8 @@ The "Other Options" are a little different. Keeping "Always Show Staff" enabled 
 If you attempt to talk in a channel that you have as disabled, ChannelFilter will still display the message you sent but also alert you that you are talking in a hidden channel.
 ![](http://puu.sh/gcRdl/ff97a93819.png)
 
+Since ChannelFilter v1.2.1, there is also the ability to ignore all help channel, trade channel, and global channel messages from all players of a specified faction. The commands for doing so can be found [here](https://github.com/Kyzderp/ChannelFilterMod/wiki/Commands). Note that the "Show Staff" and "Show Own Name" preferences will override the faction ignoring.
+
 Note that this mod cancels the chat message packet completely, so if you are ignoring a chat channel, it will NOT get logged into your client logs at all, including TabbyChat logs. Disabling a chat channel will override TabbyChat, meaning it still won't show up even if your TabbyChat is tabbed onto that channel. The main downside to this is that even after you re-enable a chat channel, you will not see the previous messages that had been sent while you had it disabled.
 
 To download and install, click [here](https://github.com/Kyzderp/ChannelFilterMod/wiki/Download-and-Installation).

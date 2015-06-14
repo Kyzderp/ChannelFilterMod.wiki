@@ -16,9 +16,13 @@ Fixed Bugs:
 Fixed Bugs:
 * MrLobaLoba filter actually works now.
 
-###Release 1.2.0###
+###Release 1.2.1###
 New Features:
 * Added ability to ignore specified factions through /cf ignore
 
 Fixed Bugs:
 * The key in control options is now correctly labelled.
+
+###Release 1.3.0###
+New Features:
+* Added ability to ignore PM's, and ability to toggle whether an automated message will be sent to any players attempting to message the user

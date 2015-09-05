@@ -9,9 +9,7 @@ Here are two easy ways to access the .minecraft folder:
 This mod uses LiteLoader! 
 * If you're using Floxmod or AMD's modpack, good for you, LiteLoader is already included. 
 * If you're using another modpack, you can check the .minecraft folder. If you see a folder called "liteconfig" you also have LiteLoader.
-* If you do NOT have LiteLoader, you can download it from [here](http://www.liteloader.com/). Click on older versions and download a 1.7.2 version.
-
-Make sure that your LiteLoader is for version 1.7.2, that's the only version I've been developing mods on so far.
+* If you do NOT have LiteLoader, you can download it from [here](http://www.liteloader.com/). Click on older versions and download a 1.7.2 or 1.7.10 version.
 
 ####Installing ChannelFilter####
 Once you have LiteLoader, the rest is easy. Simply download the ChannelFilter mod from the below link and drag it into the "mods" folder under the .minecraft folder.

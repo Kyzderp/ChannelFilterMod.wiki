@@ -17,8 +17,13 @@ Make sure that your LiteLoader is for version 1.7.2, that's the only version I'v
 Once you have LiteLoader, the rest is easy. Simply download the ChannelFilter mod from the below link and drag it into the "mods" folder under the .minecraft folder.
 
 ####Download Links####
+#####1.7.2#####
 * [Version 1.0.0](http://www.mediafire.com/download/7adlfdfzgld97v2/mod_TEchannelFilter_1.0.0_mc1.7.2.litemod)
 * [Version 1.1.0](http://www.mediafire.com/download/vvy56yie281hfs9/mod_TEchannelFilter_1.1.0_mc1.7.2.litemod)
 * [Version 1.1.1](http://www.mediafire.com/download/6c5f4prd4xd79v0/mod_TEchannelFilter_1.1.1_mc1.7.2.litemod)
 * [Version 1.2.1](http://www.mediafire.com/download/lffglf1095x6a33/mod_TEchannelFilter_1.2.1_mc1.7.2.litemod)
 * [Version 1.3.0](http://www.mediafire.com/download/1ofg70j25wk2ifb/mod_TEchannelFilter_1.3.0_mc1.7.2.litemod)
+* [Version 1.3.1](http://www.mediafire.com/download/i5m3a37ea24jtee/mod_TEchannelFilter_1.3.1_mc1.7.2.litemod)
+
+#####1.7.10#####
+* [Version 1.3.1](http://www.mediafire.com/download/8fbqudefspymckd/mod_channelfilter_1.3.1_mc1.7.10.litemod)

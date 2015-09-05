@@ -26,3 +26,9 @@ Fixed Bugs:
 ###Release 1.3.0###
 New Features:
 * Added ability to ignore PM's, and ability to toggle whether an automated message will be sent to any players attempting to message the user
+
+###Release 1.3.1###
+Now ported to 1.7.10 as well.
+
+Fixed Bugs:
+* Added anti-spamkick for autoreply when PM's are off by putting it in queue to send at intervals

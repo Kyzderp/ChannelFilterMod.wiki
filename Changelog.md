@@ -32,3 +32,7 @@ Now ported to 1.7.10 as well.
 
 Fixed Bugs:
 * Added anti-spamkick for autoreply when PM's are off by putting it in queue to send at intervals
+
+###Release 1.3.2###
+Fixed Bugs:
+* Unrecognized channels in the same format as regular channels no longer crashes the client

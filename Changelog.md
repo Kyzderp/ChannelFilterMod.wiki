@@ -36,3 +36,6 @@ Fixed Bugs:
 ###Release 1.3.2###
 Fixed Bugs:
 * Unrecognized channels in the same format as regular channels no longer crashes the client
+
+###Release 1.4.0###
+Updated to 1.8. No longer supporting 1.7.

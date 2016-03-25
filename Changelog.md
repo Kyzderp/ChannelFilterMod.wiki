@@ -39,3 +39,12 @@ Fixed Bugs:
 
 ###Release 1.4.0###
 Updated to 1.8. No longer supporting 1.7.
+
+###Release 2.0.0
+New Features:
+* Now supports V3 formats
+* Now supports World chat
+
+Fixed Bugs:
+* Fixed filters so that they work with the new channel formats
+* Fixed PM automessage because a certain Zee changed PM formats

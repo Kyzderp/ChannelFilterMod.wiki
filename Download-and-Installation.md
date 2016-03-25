@@ -30,3 +30,4 @@ Once you have LiteLoader, the rest is easy. Simply download the ChannelFilter mo
 
 ####1.8####
 * [Version 1.4.0](http://www.mediafire.com/download/ljnwnn6eyqrd1af/mod_TEchannelFilter_1.4.0_mc1.8.litemod)
+* [Version 2.0.0](http://www.mediafire.com/download/odldknb53mww5xl/mod_TEchannelFilter_2.0.0_mc1.8.litemod)

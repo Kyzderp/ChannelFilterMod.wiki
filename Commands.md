@@ -1,5 +1,18 @@
-The following describes all the commands you can use for the faction-ignoring feature of ChannelFilter.
+##PM Whitelist
+#####/cf whitelist list
+This lists your current whitelist.
 
+#####/cf whitelist add &lt;name&gt;
+This adds a name to your whitelist.
+
+#####/cf whitelist remove &lt;name&gt;
+This removes a name from your whitelist.
+
+#####/cf whitelist reload
+This reloads your whitelist from file.
+
+
+##Faction Ignoring
 #####/cf ignore###
 This lists the factions that you are currently ignoring. Note that this list is cleared each time Minecraft is restarted as well.
 

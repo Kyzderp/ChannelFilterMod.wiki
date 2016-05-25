@@ -48,3 +48,8 @@ New Features:
 Fixed Bugs:
 * Fixed filters so that they work with the new channel formats
 * Fixed PM automessage because a certain Zee changed PM formats
+
+###Release 2.1.0
+New Features:
+* Can use whitelist for PM through /cf whitelist
+* Disabled channels now save across client restarts
